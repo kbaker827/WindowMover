@@ -1,7 +1,5 @@
 # WindowMover
 
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
-
 PowerShell utility to save and restore window layouts, sizes, and positions on Windows. Perfect for multi-monitor setups and quickly arranging your workspace.
 
 ## Overview
